@@ -10,5 +10,5 @@ Do airway genes reveal severe asthma, or just age and steroid treatment? A re-an
 ## Run
 
 pip install -r requirements.txt
-python asthma_analysis_simple.py  
+python asthma_analysis.py  
 streamlit run app.py               
